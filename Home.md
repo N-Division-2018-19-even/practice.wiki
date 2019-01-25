@@ -1,1 +1,5 @@
 Welcome to the practice wiki!
+
+
+
+![https://www.google.com/imgres?imgurl=https%3A%2F%2Fcdn-images-1.medium.com%2Fmax%2F1600%2F1*nZgHhWUTYKXNVym_TKikgA.png&imgrefurl=https%3A%2F%2Fmedium.com%2F%40melissalangwrites%2Ffamous-logos-designed-by-women-81c8c7ed9a7d&docid=we7WQ0vfvkrjOM&tbnid=CVcETHEamPnl-M%3A&vet=10ahUKEwicyqbQu4ngAhWafH0KHR0tAsYQMwh4KA4wDg..i&w=1280&h=820&bih=664&biw=1366&q=logo&ved=0ahUKEwicyqbQu4ngAhWafH0KHR0tAsYQMwh4KA4wDg&iact=mrc&uact=8](https://www.google.com/imgres?imgurl=https%3A%2F%2Fcdn-images-1.medium.com%2Fmax%2F1600%2F1*nZgHhWUTYKXNVym_TKikgA.png&imgrefurl=https%3A%2F%2Fmedium.com%2F%40melissalangwrites%2Ffamous-logos-designed-by-women-81c8c7ed9a7d&docid=we7WQ0vfvkrjOM&tbnid=CVcETHEamPnl-M%3A&vet=10ahUKEwicyqbQu4ngAhWafH0KHR0tAsYQMwh4KA4wDg..i&w=1280&h=820&bih=664&biw=1366&q=logo&ved=0ahUKEwicyqbQu4ngAhWafH0KHR0tAsYQMwh4KA4wDg&iact=mrc&uact=8)
